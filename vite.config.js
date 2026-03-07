@@ -1,5 +1,5 @@
-import { defineConfig } from 'vite'
+import { defineConfig } from "vite";
 
 export default defineConfig({
-  base: '/Weather-Api-Dashboard/'
-})
+  base: "/Weather-Api-Dashboard/"
+});

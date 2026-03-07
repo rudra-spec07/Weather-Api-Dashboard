@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Weather Dashboard</title>
+
+<link rel="stylesheet" href="./src/style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<h1>🌦 Weather Dashboard</h1>
+
+<form id="weather-form">
+
+<input
+id="city"
+type="text"
+placeholder="Enter city name"
+/>
+
+<button type="submit">Search</button>
+
+</form>
+
+<div id="history" class="history"></div>
+
+<div id="loading" class="loading hidden">
+Loading weather...
+</div>
+
+<div id="output" class="weather-card"></div>
+
+<h2 class="forecast-title">5 Day Forecast</h2>
+
+<div id="forecast" class="forecast"></div>
+
+</div>
+
+<script type="module" src="./src/main.js"></script>
+
+</body>
+</html>
